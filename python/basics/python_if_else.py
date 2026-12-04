@@ -1,6 +1,8 @@
 # Problem: Python If-Else
+# Link: https://www.hackerrank.com/challenges/py-if-else/problem?isFullScreen=true
 # Platform: HackerRank
 # Topic: Introduction
+# Task: print "Weird" or "Not Weird" according to a number n
 # Approach: Used if-elif-else with n % 2 to check odd/even, then range checks for even numbers.
 # Time Complexity: O(1)
 # Space Complexity: O(1)
