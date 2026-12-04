@@ -8,19 +8,23 @@
 # Space Complexity: O(M)
 
 if __name__ == '__main__':
-    n = int(input())
-    lst = []
+    N = int(input())
+    arr = []
 
-    actions = {
-        "insert":  lambda i, e: lst.insert(i, e),
-        "remove":  lambda e: lst.remove(e),
-        "append":  lambda e: lst.append(e),
-        "sort":    lambda: lst.sort(),
-        "pop":     lambda: lst.pop(),
-        "reverse": lambda: lst.reverse(),
-        "print":   lambda: print(lst),
-    }
+    for _ in range(N):
+        command = input().split()
 
-    for _ in range(n):
-        cmd, *args = input().split()
-        actions[cmd](*map(int, args))
+        if command[0] == "insert":
+            arr.insert(int(command[1]), int(command[2]))
+        elif command[0] == "print":
+            print(arr)
+        elif command[0] == "remove":
+            arr.remove(int(command[1]))
+        elif command[0] == "append":
+            arr.append(int(command[1]))
+        elif command[0] == "sort":
+            arr.sort()
+        elif command[0] == "pop":
+            arr.pop()
+        elif command[0] == "reverse":
+            arr.reverse()
