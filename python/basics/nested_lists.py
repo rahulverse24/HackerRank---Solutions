@@ -1,7 +1,7 @@
 # Problem: Nested Lists
 # Link: https://www.hackerrank.com/challenges/nested-list/problem?isFullScreen=true
 # Platform: HackerRank
-# Topic: Basics (Operators)
+# Topic: Basics (Nested Lists)
 # Task: Given the names and grades of N students, store them in a nested list and print the name(s) of the student(s) with the second lowest grade, in alphabetical order, one name per line.
 # Approach:
 #   1. Read each student as [name, grade] into a nested list.
